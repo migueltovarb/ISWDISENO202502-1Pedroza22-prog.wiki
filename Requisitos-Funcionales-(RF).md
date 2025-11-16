@@ -1,5 +1,7 @@
-Requerimientos Funcionales (RF) del Sistema de Gestión de Reservas de Parqueaderos
-1. Gestión de Usuarios
+# Requerimientos del Sistema de Gestión de Reservas de Parqueaderos
+
+## Requerimientos Funcionales (RF) del Sistema de Gestión de Reservas de Parqueaderos
+### 1. Gestión de Usuarios
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -33,7 +35,7 @@ RF-004 | Cierre de sesión | El sistema debe permitir cerrar   sesión de forma 
 </html>
 
 
-2. Gestión de Reservas y Pagos
+### 2. Gestión de Reservas y Pagos
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -68,7 +70,7 @@ RF-008 | Cálculo de tarifa | El sistema debe calcular la tarifa total de la res
 
 
 
-3. Control de Acceso y Notificaciones
+### 3. Control de Acceso y Notificaciones
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -103,7 +105,7 @@ RF-018 | Notificación de recordatorio | El sistema debe enviar un correo   elec
 
 </html>
 
-4. Gestión de Administración
+### 4. Gestión de Administración
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
