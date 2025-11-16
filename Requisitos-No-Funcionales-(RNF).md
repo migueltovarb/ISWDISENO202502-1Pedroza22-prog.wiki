@@ -96,7 +96,7 @@ RNF-012 | Disponibilidad | El sistema debe garantizar una   disponibilidad del 9
 
 </html>
 
-##2.4 Usabilidad
+## 2.4 Usabilidad
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
