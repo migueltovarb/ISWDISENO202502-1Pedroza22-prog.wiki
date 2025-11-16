@@ -7,7 +7,6 @@ Este proyecto aborda la necesidad de eliminar las filas y la incertidumbre en la
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Componente | Descripción
 -- | --
 Final | Reserva anticipada, pago en línea (transacción única), confirmación por código QR/correo, acceso/salida rápida (LPR o QR).
